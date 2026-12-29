@@ -6,7 +6,7 @@
 
 <p align="center"><b>免费听歌 · 免费下载 · 无损音质 · 无需各平台会员</b></p>
 
-<p align="center"><a href="https://github.com/xandy0209/MusicHub-Releases/releases/latest"><b>⬇️ 下载 MusicHub-1.0.0.apk（Android）</b></a></p>
+<p align="center"><a href="https://github.com/xandy0209/MusicHub-Releases/releases/latest"><b>⬇️ 下载 MusicHub-1.1.0.apk（Android）</b></a></p>
 
 聚音（MusicHub）是一款装在手机里的音乐 App。不用开通任何平台的会员，也不用在多个音乐 App 之间来回切换——想听的歌直接搜、直接听，喜欢的歌一键下载到手机，离线也能听。无需注册登录，所有个人数据只保存在本机。
 
@@ -31,6 +31,7 @@
 - **下载位置可选**：保存到系统「下载」→ 聚音、系统「音乐」→ 聚音（进入系统媒体库，音乐播放器也能扫到），或应用专属目录。
 - **媒体控制**：通知栏、锁屏与系统媒体卡片显示封面、歌名、歌手和播放控制；耳机线控、蓝牙按键可直接切歌/暂停。
 - **数据备份与恢复**：离开 App 时自动备份到「下载/聚音/聚音备份.json」，卸载重装后可一键恢复我喜欢、最近播放、搜索历史和下载记录，也可以手动立即备份。
+- **应用内更新**：启动时自动检查新版本，一键下载并安装；也可以在「我的 → 版本更新」里手动检查。
 - **预加载下一首**：提前准备好下一首，切歌更顺畅。
 
 ## 界面预览
@@ -44,7 +45,7 @@
   <tr>
     <td align="center"><img src="docs/screenshots/lyrics.png" width="230" /><br /><sub>歌词 · 逐字点亮</sub></td>
     <td align="center"><img src="docs/screenshots/favorites.png" width="230" /><br /><sub>我喜欢 · 已下载歌曲带标记</sub></td>
-    <td align="center"><img src="docs/screenshots/mine.png" width="230" /><br /><sub>我的 · 音质、下载位置与备份</sub></td>
+    <td align="center"><img src="docs/screenshots/mine.png" width="230" /><br /><sub>我的 · 音质、下载位置、备份与更新</sub></td>
   </tr>
 </table>
 
@@ -52,13 +53,14 @@
 
 ### Android
 
-从 [Releases](https://github.com/xandy0209/MusicHub-Releases/releases/latest) 下载 **MusicHub-1.0.0.apk**（应用名「聚音」，包名 `com.xandy.musichub`），传到 Android 手机安装即可使用。
+从 [Releases](https://github.com/xandy0209/MusicHub-Releases/releases/latest) 下载 **MusicHub-1.1.0.apk**（应用名「聚音」，包名 `com.xandy.musichub`），传到 Android 手机安装即可使用。
 
 ## 使用小贴士
 
 - 音质首选项在「我的 → 默认音质」中设置；播放页底部的胶囊按钮可随时切换高品质 / 无损 FLAC。
 - 下载保存位置在「我的 → 下载位置」中切换，默认是「文件管理 → 下载 → 聚音」。
 - 换手机或卸载重装后，打开 App 会提示「恢复旧数据？」，选择备份文件「下载/聚音/聚音备份.json」即可恢复全部记录。
+- 更新版本在「我的 → 版本更新」中检查；有新版本时启动 App 会自动提示，按引导下载安装即可（首次安装需允许「安装未知应用」）。
 - 歌曲资源来自第三方公开接口，个别歌曲可能因上游原因暂时无法播放，可点「下一首」或稍后重试。
 
 ## 声明
