@@ -6,7 +6,7 @@
 
 <p align="center"><b>免费听歌 · 免费下载 · 无损音质 · 无需各平台会员</b></p>
 
-<p align="center"><a href="https://github.com/xandy0209/MusicHub-Releases/releases/latest"><b>⬇️ 下载 MusicHub-1.1.0.apk（Android）</b></a></p>
+<p align="center"><a href="https://github.com/xandy0209/MusicHub-Releases/releases/latest"><b>⬇️ 下载 MusicHub-1.2.0.apk（Android）</b></a></p>
 
 聚音（MusicHub）是一款装在手机里的音乐 App。不用开通任何平台的会员，也不用在多个音乐 App 之间来回切换——想听的歌直接搜、直接听，喜欢的歌一键下载到手机，离线也能听。无需注册登录，所有个人数据只保存在本机。
 
@@ -53,7 +53,7 @@
 
 ### Android
 
-从 [Releases](https://github.com/xandy0209/MusicHub-Releases/releases/latest) 下载 **MusicHub-1.1.0.apk**（应用名「聚音」，包名 `com.xandy.musichub`），传到 Android 手机安装即可使用。
+从 [Releases](https://github.com/xandy0209/MusicHub-Releases/releases/latest) 下载 **MusicHub-1.2.0.apk**（应用名「聚音」，包名 `com.xandy.musichub`），传到 Android 手机安装即可使用。
 
 ## 使用小贴士
 
